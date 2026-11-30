@@ -17,7 +17,7 @@ That is the skill itself: the method as it stands today, with the edits made in 
 
 - **The project id** is in the repo's `.epicontext`, in the session start, or in `list_projects`. Without a project, leave it out.
 - **A reference the skill names** (`references/<file>.md`) loads the same way: `get_skill(name: "epicontext-core/references/<file>")`.
-- **Its sub-skills** — one craft or way of thinking each: `skill-authoring`, `workshop-boards` — load the same way, by name: `get_skill(name: "skill-authoring")`. The skill lists them all; the briefing names the one a task needs.
+- **Its sub-skills** — one craft or way of thinking each: `fresh-eyes-review`, `skill-authoring`, `workshop-boards` — load the same way, by name: `get_skill(name: "fresh-eyes-review")`. The skill lists them all; the briefing names the one a task needs.
 - **Never work from memory or from a copy on disk** (an older plugin, a `.claude/skills` folder): it lacks both.
 
 If the Epic Context tools (get_orientation, get_briefing and the rest) are not in this session, Epic Context is not connected here: say so, and tell the person how to connect it. In Claude Code in a terminal: run `claude mcp add --scope user --transport http epiccontext https://www.epiccontext.com/api/mcp` in the shell, then in a session type /mcp, pick epiccontext and choose Authenticate to sign in in the browser. In the Claude desktop app: Settings → Connectors → Add custom connector, with the same address.

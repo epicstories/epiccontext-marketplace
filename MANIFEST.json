@@ -1,7 +1,7 @@
 {
-  "version": "0.1.99",
+  "version": "0.1.100",
   "mcp_url": "https://www.epiccontext.com/api/mcp",
-  "library_hash": "61e71a250b570dae",
+  "library_hash": "2c2346e3de5359fd",
   "skills": [
     {
       "name": "epicontext-brand",
@@ -17,7 +17,7 @@
     {
       "name": "epicontext-build",
       "version": "1.0.0",
-      "contenthash": "345bba36e6bd06a1",
+      "contenthash": "3b6e698129ce593c",
       "requires": [
         "api_endpoint",
         "api_spec",
@@ -46,7 +46,7 @@
     {
       "name": "epicontext-core",
       "version": "1.0.0",
-      "contenthash": "5af796f935f7982b",
+      "contenthash": "ea8496d07cae08aa",
       "requires": []
     },
     {
