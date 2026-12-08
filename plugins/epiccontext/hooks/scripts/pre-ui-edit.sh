@@ -31,7 +31,7 @@ if [ -n "$route" ]; then
     held_page="$(ec_marker "held-page-$key" "$session")"
     [ -f "$held_page" ] && exit 0
     touch "$held_page" 2>/dev/null || exit 0  # no place to remember the hold: never deny for ever
-    reason="$(printf 'Epic Context: this file draws the page %s. Call get_briefing(task_type: "ui-page", target: "%s", task: "<the task in a sentence>", project_id: "%s") through the Epic Context MCP connector before you change it. It brings the page, its template and its components; if the page is not in the brain yet, it says so with the create_block call to make — write that page in this change, because the prototype and the widget show the context of a page only through it. Load the epicontext-design skill with get_skill and the project_id if you have not. Then make this edit again. If the Epic Context tools are not available in this session, say so to the user and retry the edit; it will go through.' "$route" "$route" "$EC_PROJECT" | ec_json_string)" || exit 0
+    reason="$(printf 'Epic Context: this file draws the page %s. Call get_briefing(task_type: "ui-page", target: "%s", task: "<the task in a sentence>", project_id: "%s"), then retry; a missing page is written in this change. Without the tools, say so and retry.' "$route" "$route" "$EC_PROJECT" | ec_json_string)" || exit 0
     printf '{"hookSpecificOutput":{"hookEventName":"PreToolUse","permissionDecision":"deny","permissionDecisionReason":%s}}\n' "$reason"
     exit 0
   fi
@@ -43,7 +43,7 @@ if [ -f "$(ec_marker briefed "$session")" ]; then
   held_design="$(ec_marker held-design "$session")"
   [ -f "$held_design" ] && exit 0
   touch "$held_design" 2>/dev/null || exit 0  # no place to remember the hold: never deny for ever
-  reason="$(printf 'Epic Context: you have the briefing; now load the design skill before this UI edit — get_skill(name: "epicontext-design", project_id: "%s") through the Epic Context connector, its method and this project'"'"'s design rules. Then make the edit again, and name the principle behind each change. If the Epic Context tools are not available in this session, say so to the user and retry the edit; it will go through.' "$EC_PROJECT" | ec_json_string)" || exit 0
+  reason="$(printf 'Epic Context: load the design skill first: get_skill(name: "epicontext-design", project_id: "%s"), then retry. Without the tools, say so and retry.' "$EC_PROJECT" | ec_json_string)" || exit 0
   printf '{"hookSpecificOutput":{"hookEventName":"PreToolUse","permissionDecision":"deny","permissionDecisionReason":%s}}\n' "$reason"
   exit 0
 fi
@@ -58,6 +58,6 @@ base="$(basename "$file")"
 target="${base%.*}"
 task_type="ui-component"
 [ -n "$route" ] && { task_type="ui-page"; target="$route"; }
-reason="$(printf 'Epic Context: read before you change UI. Call get_briefing(task_type: "%s", target: "%s", task: "<the task in a sentence>", project_id: "%s") through the Epic Context MCP connector, follow it — design is judged with the epicontext-design skill: load it with get_skill and the project_id if you have not, so you also get the design rules of this project — then make this edit again and pass its briefing_id when you write context. If the Epic Context tools are not available in this session, say so to the user and retry the edit; it will go through.' "$task_type" "$target" "$EC_PROJECT" | ec_json_string)" || exit 0
+reason="$(printf 'Epic Context: read before you change UI. Call get_briefing(task_type: "%s", target: "%s", task: "<the task in a sentence>", project_id: "%s"), then retry and pass its briefing_id when you write context. Without the tools, say so and retry.' "$task_type" "$target" "$EC_PROJECT" | ec_json_string)" || exit 0
 printf '{"hookSpecificOutput":{"hookEventName":"PreToolUse","permissionDecision":"deny","permissionDecisionReason":%s}}\n' "$reason"
 exit 0
