@@ -1,7 +1,7 @@
 {
-  "version": "0.1.106",
+  "version": "0.1.107",
   "mcp_url": "https://www.epiccontext.com/api/mcp",
-  "library_hash": "7a3160b1ceb45c52",
+  "library_hash": "8f0c6312694ef175",
   "skills": [
     {
       "name": "epicontext-brand",
@@ -40,19 +40,19 @@
     {
       "name": "epicontext-context",
       "version": "1.0.0",
-      "contenthash": "556d92caaf18df3c",
+      "contenthash": "4f4c3fd0ce5f24e6",
       "requires": []
     },
     {
       "name": "epicontext-core",
       "version": "1.0.0",
-      "contenthash": "6113131941e95fc7",
+      "contenthash": "6d47d82e1f2c2615",
       "requires": []
     },
     {
       "name": "epicontext-design",
       "version": "1.0.0",
-      "contenthash": "f52ded076eacb519",
+      "contenthash": "ca46170621812e84",
       "requires": [
         "brand_asset",
         "brand_moodboard",
@@ -69,7 +69,7 @@
     {
       "name": "epicontext-marketing",
       "version": "1.0.0",
-      "contenthash": "3d16cc6143272d83",
+      "contenthash": "de05ac3e19a2fcf7",
       "requires": [
         "campaign",
         "channel",
@@ -93,7 +93,7 @@
     {
       "name": "epicontext-product",
       "version": "1.0.0",
-      "contenthash": "7570636dd70c7335",
+      "contenthash": "d1a155895cb29c98",
       "requires": [
         "content_page",
         "feature",
@@ -123,13 +123,13 @@
     {
       "name": "epicontext-suite",
       "version": "1.0.0",
-      "contenthash": "6814598fbc986596",
+      "contenthash": "1e0388400c1807cb",
       "requires": []
     },
     {
       "name": "epicontext-users",
       "version": "1.0.0",
-      "contenthash": "4fcbd3c917c993d6",
+      "contenthash": "9612d8d8318d7800",
       "requires": [
         "competitor",
         "customer_insight",
