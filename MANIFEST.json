@@ -1,7 +1,7 @@
 {
-  "version": "0.1.110",
+  "version": "0.1.111",
   "mcp_url": "https://www.epiccontext.com/api/mcp",
-  "library_hash": "aff0c9e52784d360",
+  "library_hash": "6ece953c76dd6f71",
   "skills": [
     {
       "name": "epicontext-brand",
@@ -123,7 +123,7 @@
     {
       "name": "epicontext-suite",
       "version": "1.0.0",
-      "contenthash": "851fc50810068b5d",
+      "contenthash": "d814cf5738be85d4",
       "requires": []
     },
     {
