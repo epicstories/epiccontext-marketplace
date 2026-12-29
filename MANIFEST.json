@@ -1,12 +1,12 @@
 {
-  "version": "0.1.111",
+  "version": "0.1.112",
   "mcp_url": "https://www.epiccontext.com/api/mcp",
-  "library_hash": "6ece953c76dd6f71",
+  "library_hash": "f7bd97695bb7614b",
   "skills": [
     {
       "name": "epicontext-brand",
       "version": "1.0.0",
-      "contenthash": "8f546b69d9d6afdd",
+      "contenthash": "b0e3cdaf584f44eb",
       "requires": [
         "brand_positioning",
         "messaging_framework",
@@ -46,7 +46,7 @@
     {
       "name": "epicontext-core",
       "version": "1.0.0",
-      "contenthash": "6d47d82e1f2c2615",
+      "contenthash": "bb411970a7200d13",
       "requires": []
     },
     {
@@ -69,7 +69,7 @@
     {
       "name": "epicontext-marketing",
       "version": "1.0.0",
-      "contenthash": "de05ac3e19a2fcf7",
+      "contenthash": "0a3b1be8e694e040",
       "requires": [
         "campaign",
         "channel",
